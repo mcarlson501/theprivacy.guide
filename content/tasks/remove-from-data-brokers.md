@@ -122,6 +122,7 @@ Removals take 24-72 hours to process. After that, searching for yourself should 
 
 **Pro Tips**
 * Take a screenshot of each removal confirmation for your records
+* Technical users who want a free, local helper can use [f*ck Data Brokers](https://databrokers.dev/) ([MIT-licensed source](https://github.com/gary23w/f-ck_data_brokers)) to generate and track privacy-rights requests from their own machine and mailbox. It cannot verify that a broker completed deletion, so keep the manual confirmation and six-month checkup steps above.
 * If you want a service to handle this automatically, EasyOptOuts.com, Kanary, and DeleteMe are reputable paid options that continuously monitor and remove your data
 * When signing up for new services, use your secondary email and minimal personal details to reduce future exposure
 
